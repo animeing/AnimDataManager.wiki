@@ -5,7 +5,7 @@ Cacheが大量にあり、一つ一つアクションを行う必要がない場
 
 ***
 
-* public bool IsRegisted<Dao, Dto>()
+### public bool IsRegisted<Dao, Dto>()
   * ジェネリクス制約
     * Dao:DaoBase<Dto>, new()
     * Dto:DtoBase<Dto>, new()
@@ -25,7 +25,7 @@ public class AnimDataManagerExample
 
 ***
 
-* public bool IsRegisted(type type)
+### public bool IsRegisted(type type)
 
   * 説明<br>
     DataCacheStoreにDaoとDtoの組み合わせが登録されているか判定を行います。
@@ -43,7 +43,7 @@ public class AnimDataManagerExample
 
 ***
 
-* public bool Regist<Dao, Dto>()
+### public bool Regist<Dao, Dto>()
   * ジェネリクス制約
     * Dao:DaoBase<Dto>, new()
     * Dto:DtoBase<Dto>, new()
@@ -64,7 +64,7 @@ public class AnimDataManagerExample
 
 ***
 
-* public bool Erase<Dao, Dto>()
+### public bool Erase<Dao, Dto>()
   * ジェネリクス制約
     * Dao:DaoBase<Dto>, new()
     * Dto:DtoBase<Dto>, new()
@@ -85,7 +85,7 @@ public class AnimDataManagerExample
 
 ***
 
-* public DataCache<Dao, Dto> GetDataCache<Dao, Dto>()
+### public DataCache<Dao, Dto> GetDataCache<Dao, Dto>()
   * ジェネリクス制約
     * Dao:DaoBase<Dto>, new()
     * Dto:DtoBase<Dto>, new()
@@ -105,7 +105,7 @@ public class AnimDataManagerExample
 
 ***
 
-* public void ClearAll()
+### public void ClearAll()
   * 説明<br>
     すべてのcacheの中身を削除します。
   * 返し<br>
@@ -122,7 +122,7 @@ public class AnimDataManagerExample
 
 ***
 
-* IEnumerator<float> ReadAllRegistoryData()
+### IEnumerator<float> ReadAllRegistoryData()
   * 説明<br>
     すべてのcacheデータの読み込みを行います。
   * 返し<br>
@@ -144,7 +144,7 @@ public class AnimDataManagerExample
 
 ***
 
-* IEnumerator<float> WriteAllRegistoryData()
+### IEnumerator<float> WriteAllRegistoryData()
   * 説明<br>
     すべてのcacheデータの書き込みを行います。
   * 返し<br>
