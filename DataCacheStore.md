@@ -85,7 +85,7 @@ public class AnimDataManagerExample
 
 ***
 
-### public DataCache<Dao, Dto> GetDataCache<Dao, Dto>()
+### public [DataCache](https://github.com/animeing/AnimDataManager/wiki/DataCache)<Dao, Dto> GetDataCache<Dao, Dto>()
   * ジェネリクス制約
     * Dao:DaoBase<Dto>, new()
     * Dto:DtoBase<Dto>, new()
