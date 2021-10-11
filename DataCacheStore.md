@@ -98,7 +98,7 @@ public class AnimDataManagerExample
 {
     void Start()
     {
-        var isRegisted = DataCacheStore.Instance.GetDataCache<ItemDao, ItemDto>();
+        var cache = DataCacheStore.Instance.GetDataCache<ItemDao, ItemDto>();
     }
 }
 ```
